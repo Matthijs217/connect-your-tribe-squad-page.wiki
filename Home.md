@@ -19,7 +19,7 @@
 | Ik heb een strategie voor debuggen in Liquid |1|
 | Ik kan data fetchen uit een REST API |2|
 | Ik snap het verschil tussen HTTP requests van de methodes GET en POST |1|
-| Ik kan data uit een REST API filteren of sorteren |2|
+| Ik kan data uit een REST API filteren of sorteren |3|
 | Ik snap wat het async keyword doet in JavaScript code |0|
 | Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON |0|
 | Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten |2|
