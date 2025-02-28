@@ -17,7 +17,7 @@
 | Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen |1|
 | Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld |2|
 | Ik heb een strategie voor debuggen in Liquid |1|
-| Ik kan data fetchen uit een REST API |2|
+| Ik kan data fetchen uit een REST API |3|
 | Ik snap het verschil tussen HTTP requests van de methodes GET en POST |1|
 | Ik kan data uit een REST API filteren of sorteren |3|
 | Ik snap wat het async keyword doet in JavaScript code |0|
